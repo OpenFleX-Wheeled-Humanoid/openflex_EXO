@@ -20,7 +20,7 @@ setup(
     maintainer_email='openarmrobot@gmail.com',
     description='EXO whole-body teleoperation adapter for OpenFlex.',
     license='OpenArmX Research and Education License',
-    tests_require=['pytest'],
+    extras_require={'test': ['pytest']},
     entry_points={
         'console_scripts': [
             'websocket_teleoperator = openflex_teleop_exo.websocket_teleoperator:main',
